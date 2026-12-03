@@ -20,9 +20,9 @@ def page(prefix, title, home=False):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#3d3b37">
-  <meta name="description" content="小沼，AI产品经理。曾就职于淘天、字节，参与电商与AI相关项目。这里记录个人介绍、产品实践与创作。">
+  <meta name="description" content="小沼曾就职于淘天、字节，参与电商与AI相关项目。这里记录个人介绍、产品实践与创作。">
   <meta property="og:title" content="{title}">
-  <meta property="og:description" content="小沼 / 庞志豪 · AI产品经理">
+  <meta property="og:description" content="小沼 / 庞志豪">
   <meta property="og:type" content="website">
   <title>{title}</title>
   <link rel="canonical" href="https://xiaozhao-ai-portfolio.ashfuasfgau.chatgpt.site/">
@@ -53,14 +53,14 @@ def page(prefix, title, home=False):
     <img src="{prefix}assets/wechat-qrcode.jpg" alt="小沼的微信公众号二维码" width="430" height="430" loading="lazy" decoding="async">
   </dialog>
   <p id="toast" class="toast" role="status" aria-live="polite"></p>
-  <noscript><div class="noscript-info"><h1>小沼 · AI 产品经理</h1><p>庞志豪，22岁，AI产品经理。先后在字节跳动豆包电商、淘天集团商品库、哈啰参与AI相关项目。</p><p>请开启 JavaScript 浏览完整网站。联系方式：1691434502@qq.com</p></div></noscript>
+  <noscript><div class="noscript-info"><h1>小沼 · 个人作品集</h1><p>庞志豪，22岁。先后在字节跳动豆包电商、淘天集团商品库、哈啰参与AI相关项目。</p><p>请开启 JavaScript 浏览完整网站。联系方式：1691434502@qq.com</p></div></noscript>
   <script src="{prefix}content.js?v={VERSIONS['content.js']}"></script>
   <script src="{prefix}app.js?v={VERSIONS['app.js']}"></script>
 </body>
 </html>
 '''
 
-routes = {"": "小沼 · AI 产品经理", "works": "Works · 小沼", "gallery": "Gallery · 小沼", "profile": "Profile · 小沼", "works/project": "Works · 小沼"}
+routes = {"": "小沼 · 个人作品集", "works": "Works · 小沼", "gallery": "Gallery · 小沼", "profile": "Profile · 小沼", "works/project": "Works · 小沼"}
 content = json.loads(subprocess.check_output([
     "node", "-e", "const fs=require('node:fs'),vm=require('node:vm');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/content.js','utf8'),c);process.stdout.write(JSON.stringify(c.window.PORTFOLIO_CONTENT));"
 ], cwd=ROOT, text=True))
