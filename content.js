@@ -2,10 +2,9 @@ window.PORTFOLIO_CONTENT = {
   displayName: "小沼",
   name: "庞志豪",
   age: 22,
-  role: "AI产品经理",
   introShort: "曾就职于淘天、字节，参与电商与 AI 相关项目。",
   profile: [
-    "庞志豪，22岁，AI产品经理。先后在字节跳动豆包电商、淘天集团商品库、哈啰参与AI相关项目，熟悉大模型评测体系搭建、数据质量管理与跨团队项目推进，能把模糊的业务诉求拆解为清晰的产品问题与目标。",
+    "庞志豪，22岁。先后在字节跳动豆包电商、淘天集团商品库、哈啰参与AI相关项目，熟悉大模型评测体系搭建、数据质量管理与跨团队项目推进，能把模糊的业务诉求拆解为清晰的产品问题与目标。",
     "具备AI Builder能力，独立完成AI辅助小说创作工具Ink Map的需求定义、产品设计、开发与上线。",
     "对AI产品保持长期关注，组建AI学习小组并定期分享前沿资讯，期待在AI产品方向持续深耕。"
   ],
@@ -21,13 +20,11 @@ window.PORTFOLIO_CONTENT = {
     {
       date: "2026.03 — 2026.10",
       company: "字节跳动",
-      role: "AI产品经理",
       description: "豆包电商"
     },
     {
       date: "2025.08 — 2026.03",
       company: "淘天集团",
-      role: "AI数据产品经理",
       description: "商品库"
     },
     {
@@ -50,7 +47,6 @@ window.PORTFOLIO_CONTENT = {
           "title": "豆包电商 Memory 个性化推荐",
           "category": "commission",
           "company": "字节跳动 · 豆包电商",
-          "role": "AI 产品经理",
           "period": "2026.03 — 2026.10",
           "summary": "从购物问答中的对比与推荐问题出发，设计用户信息优先级、记忆策略和回答规范，让推荐能够结合用户当前需求与历史偏好。",
           "tags": [
@@ -97,7 +93,6 @@ window.PORTFOLIO_CONTENT = {
           "title": "豆包电商购物问答体验评估体系",
           "category": "commission",
           "company": "字节跳动 · 豆包电商",
-          "role": "AI 产品经理",
           "period": "2026.03 — 2026.10",
           "summary": "重构覆盖回答文本、商品卡与图片输入的购物问答评估体系，统一判定标准，为模型迭代与版本上线提供依据。",
           "tags": [
@@ -148,7 +143,6 @@ window.PORTFOLIO_CONTENT = {
           "title": "商品库训练数据质量体系建设",
           "category": "commission",
           "company": "淘天集团 · 商品库",
-          "role": "AI 数据产品经理",
           "period": "2025.08 — 2026.03",
           "summary": "承接类目识别、属性抽取与同款归并的数据需求，统筹多供应商标注团队，建立数据标准、交付管理和质量治理流程。",
           "tags": [
